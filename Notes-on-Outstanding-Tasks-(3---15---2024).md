@@ -9,7 +9,8 @@ Here are some open tasks. If you'd like to pick up a task, open an issue (if the
 # Large Refactors
 
 - Pub/Sub message queue as interface between application and runtime for I/O, introspection, error handling
-- Allow model changes at runtime
+- Move model configuration/selection to runtime
+- Add GPU backend (webgpu?)
 
 # Google Workflow Items
 
@@ -21,3 +22,4 @@ Here are some open tasks. If you'd like to pick up a task, open an issue (if the
 - self-extend capability https://github.com/google/gemma.cpp/issues/60
 - self-consistency decoding https://arxiv.org/abs/2203.11171
 - start work towards webgpu backend
+- FTXUI based tui
