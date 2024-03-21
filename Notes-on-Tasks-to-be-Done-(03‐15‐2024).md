@@ -2,8 +2,8 @@ Here are some open tasks. If you'd like to pick up a task, open an issue (if the
 
 # Incremental Library Improvements
 
-- MQA Implementation for 2B models
-- Refactor terminal UI code out of `run.cc` into a reusable header
+- MQA Implementation for 2B models (WIP at https://github.com/google/gemma.cpp/pull/114)
+- Refactor terminal repl code out of `run.cc` into a reusable header
 - Toy example of an alternative model in examples/
 
 # Large Refactors
