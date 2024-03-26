@@ -19,7 +19,9 @@ The purpose of using automation for PR->`dev` merges and a manual release gate f
 - Don't block - Minimal blocking / friction for PR, take advantage of CI / automation for aggressively merging PRs at a relatively high velocity / low overhead, minimize blocking on the availability of maintainers.
 - Don't break - Most end users probably don't care about any individual PRs and would be more negatively affected if functionality either broke or changed in unexpected ways. We also want to avoid quasi-pager emergencies of fixing breaking changes or rolling back subtly breaking commits over the weekend/after hours.
 
-This dual track between fast iteration on `dev` and manual gating on `main`, gets us most benefits of . For power users who want to track (eg bindings maintainers) the latest PR, there's little cost to this as they can continuously track `dev`. Non-power users probably only notice if something is broken, `main` provides a buffer between fast iteration and their UX.
+This dual track between fast iteration on `dev` and manual gating on `main`, gets us most benefits of both continuous automated release as well as release manager owned manual release process:
+- For power users who want to track (eg bindings maintainers) the latest PR, there's little cost to this as they can continuously track `dev`.
+- Non-power users probably only notice if something is broken, `main` provides a buffer between fast iteration and their UX.
 
 # Possibilities for More Automation + Limitations
 
