@@ -23,7 +23,7 @@ This dual track between fast iteration on `dev` and manual gating on `main`, get
 - For power users who want to track (eg bindings maintainers) the latest PR, there's little cost to this as they can continuously track `dev`.
 - Non-power users probably only notice if something is broken, `main` provides a buffer between fast iteration and their UX.
 
-# Possibilities for More Automation and Limitations of Automation
+# Possibilities for More Automation and Limitations
 
 Can we automate more or all of this?
 
