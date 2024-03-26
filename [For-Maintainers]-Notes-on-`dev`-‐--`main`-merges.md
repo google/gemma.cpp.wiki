@@ -23,7 +23,7 @@ This dual track between fast iteration on `dev` and manual gating on `main`, get
 - For power users who want to track (eg bindings maintainers) the latest PR, there's little cost to this as they can continuously track `dev`.
 - Non-power users probably only notice if something is broken, `main` provides a buffer between fast iteration and their UX.
 
-# Possibilities for More Automation + Limitations
+# Possibilities for More Automation and Limitations of Automation
 
 Can we automate more or all of this?
 
@@ -33,7 +33,7 @@ However, the interaction surface of LLM apps are not 1:1 transferrable with stan
 
 Two small examples: 1) code/model artifact syncing - if we update the model artifact (eg the recent MHA -> MQA) including in the CI, we could easily miss that this impacts users with either new version of the code + old version of the artifact or an old version of the code + new version of the artifact. Running into this in the manual check leads us to update docs + error messages to minimize the impact. 2) While CI is probably limited to short generations to avoid increasing overhead, some bugs may only be visible after longer generations (generation quality degredation, fence-post errors).
 
-Although these two issues could benefit from at least be partial mitigation, LLM testing has unique concerns that make comprehensive automated testing a challenge and at the same time gating dev/main has relatively few costs.
+Although these two issues could benefit from at least be partial mitigation, LLM testing has unique concerns that make comprehensive automated testing a challenge and at the same time gating dev/main has relatively few costs. Consider also an idealized version of automation where evals are run end-to-end, even in that idealized scenario we run into LLM evals being an open research problem which are complemented by manual out-of-distribution checking.
 
 # Releases
 
