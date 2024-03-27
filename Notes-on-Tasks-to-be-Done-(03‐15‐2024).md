@@ -8,7 +8,8 @@ Here are some open tasks. If you'd like to pick up a task, open an issue (if the
 
 # Large Refactors
 
-- Pub/Sub message queue as interface between application and runtime for I/O, introspection, error handling
+- Pub/Sub message queue as interface between application and runtime for I/O, introspection
+- Error handling as return values so that applications can handle failure states in their own ways.
 - Move model configuration/selection to runtime
 - Add GPU backend (webgpu?)
 
