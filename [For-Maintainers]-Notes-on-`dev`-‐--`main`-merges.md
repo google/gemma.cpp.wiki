@@ -45,3 +45,13 @@ We've cut releases relatively informally here https://github.com/google/gemma.cp
 Github has some nice automation around release notes - note the `What's Changed` and `New Contributors` sections in 0.1.1 are automated suggestions. 
 
 We're not targeting a particular cadence, with the current velocity of the project it seems like ~ once every 1-2 months feels like enough of a change to cut a minor version. This could slow down (eg quarterly/bi-annually if development is at a steady state) or speed up if there's a particular major feature release planned (eg a new model variation supported or major refactoring).
+
+## Process
+
+- Go to https://github.com/google/gemma.cpp/releases
+- "Draft New Release" button
+- Choose the next version number from the "Choose a Tag" drop down
+- Use the same version number for the "Release Title" text box
+- Enter a few high-level bullet points in the description box
+- Click "Generate release notes" which fills in the callouts to PRs, contributors :)
+- At the button either "Publish Release" or "Save draft"
